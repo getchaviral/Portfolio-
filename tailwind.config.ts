@@ -9,35 +9,42 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "#08090a",
-        foreground: "#f4f4f5",
-        muted: "#a1a1aa",
-        line: "rgba(255, 255, 255, 0.09)",
-        panel: "#0d0e10",
-        accent: "#8b5cf6",
+        paper: "#f7f5f0",
+        raised: "#fffdf8",
+        ink: "#14130f",
+        muted: "#57534a",
+        faint: "#6f6a5f",
+        chip: "#ebe6db",
+        accent: {
+          DEFAULT: "#a5341d",
+          dark: "#8a2b15",
+        },
+        live: "#2f6b46",
       },
       fontFamily: {
         sans: [
-          "Inter",
+          "var(--font-sans)",
           "ui-sans-serif",
           "system-ui",
           "-apple-system",
-          "BlinkMacSystemFont",
-          "\"Segoe UI\"",
+          "Segoe UI",
           "sans-serif",
         ],
+        display: ["var(--font-display)", "Georgia", "Times New Roman", "serif"],
         mono: [
-          "\"SFMono-Regular\"",
+          "var(--font-mono)",
+          "ui-monospace",
+          "SFMono-Regular",
           "Consolas",
-          "\"Liberation Mono\"",
           "monospace",
         ],
       },
-      boxShadow: {
-        glow: "0 0 60px rgba(139, 92, 246, 0.14)",
+      letterSpacing: {
+        dossier: "0.16em",
       },
-      backgroundImage: {
-        grid: "linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px)",
+      maxWidth: {
+        shell: "72rem",
+        document: "52rem",
       },
     },
   },
