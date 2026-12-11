@@ -1,49 +1,59 @@
 import { mkdir, writeFile } from "node:fs/promises";
 
 const lines = [
-  ["Aviral Shukla", 22],
-  ["FULL STACK DEVELOPER", 10],
-  ["Noida, India  |  shuklaaviral403@gmail.com  |  github.com/getchaviral", 9],
+  ["AVIRAL SHUKLA", 20],
+  ["Full Stack Developer", 10],
+  ["Noida, India | shuklaaviral403@gmail.com | +91-9555780318", 9],
+  ["github.com/getchaviral | linkedin.com/in/aviral-shukla-736a7622b", 9],
   ["", 9],
-  ["PROFILE", 11],
-  ["Full Stack Developer experienced in React.js, Node.js, Express.js, MongoDB,", 9],
-  ["Redis, OAuth 2.0, JWT authentication, Razorpay, and scalable backend systems.", 9],
+  ["SUMMARY", 10],
+  ["Full-stack developer with experience across React, TypeScript, Node.js, SQL and NoSQL databases,", 9],
+  ["authentication, file management, REST APIs and AI-powered web workflows.", 9],
   ["", 9],
-  ["PROJECTS", 11],
-  ["BloodBond Platform", 10],
-  ["Donor matching, Google OAuth, Redis caching, RBAC, and REST APIs.", 9],
-  ["Stack: React.js, Node.js, Express.js, MongoDB, Redis", 9],
+  ["EXPERIENCE", 10],
+  ["Full Stack Developer | Inkhub Tattoos India | Sep 2026-Dec 2026", 9],
+  ["Built an internal business dashboard for onboarding, connected accounts, Google Drive and Shopify orders.", 8],
+  ["Developed team chat, discussion threads, task management and Shopify/WhatsApp workflows.", 8],
   ["", 9],
-  ["Reservify", 10],
-  ["Booking system, Razorpay payments, admin dashboard, RBAC, and JWT auth.", 9],
-  ["Stack: React.js, Node.js, Express.js, MongoDB", 9],
+  ["Full Stack Developer Intern | Totely India | Jul 2026-Aug 2026", 9],
+  ["Built an AI-powered exhibition platform with React, TypeScript, Node.js, Express and MySQL.", 8],
+  ["Implemented JWT, REST APIs, GCS uploads and hardened validation, SQL parameterization and rate limiting.", 8],
   ["", 9],
-  ["MUGGAM", 10],
-  ["Text-to-video workflow, responsive UI, FFmpeg processing, and Google OAuth.", 9],
+  ["Frontend Developer Intern | Vaishnav Technologies | Jul 2025-Aug 2025", 9],
+  ["Built responsive React and Tailwind interfaces and integrated REST APIs; resolved UI defects.", 8],
   ["", 9],
-  ["SKILLS", 11],
-  ["Frontend: React, Next.js, JavaScript, TypeScript, Tailwind CSS", 9],
-  ["Backend: Node.js, Express.js, REST APIs, OAuth 2.0, JWT", 9],
-  ["Data: MongoDB, MySQL, Redis", 9],
-  ["Core: DSA, OOP, DBMS, Operating Systems, Computer Networks", 9],
+  ["PROJECTS", 10],
+  ["Media Automation Platform | React, Node.js, PostgreSQL, FFmpeg, YouTube API", 9],
+  ["Co-developed reusable frontend components and YouTube OAuth/publishing integrations.", 8],
   ["", 9],
-  ["ACHIEVEMENTS", 11],
-  ["300+ DSA problems solved", 9],
-  ["Frontend Developer Internship", 9],
-  ["Top 30 among 200+ teams at Build With Delhi Hackathon", 9],
-  ["Smart India Hackathon Participant", 9],
+  ["BloodBond Platform | React, Node.js, Express, MongoDB, Redis", 9],
+  ["Built blood search with Redis caching, Google OAuth, JWT and role-based access.", 8],
+  ["", 9],
+  ["Reservify | React, Node.js, Express, MongoDB, JWT, Razorpay", 9],
+  ["Built reservations, payments and an admin dashboard with CRUD operations.", 8],
+  ["", 9],
+  ["SKILLS", 10],
+  ["Languages: JavaScript, TypeScript, Python, HTML, CSS", 8],
+  ["Frontend: React.js, Next.js, Tailwind CSS", 8],
+  ["Backend: Node.js, Express.js, REST APIs, JWT", 8],
+  ["Data & Tools: PostgreSQL, MySQL, MongoDB, Redis, Git, GitHub, Docker, Vercel, FFmpeg", 8],
+  ["", 9],
+  ["EDUCATION", 10],
+  ["B.Tech, Computer Science and Engineering | JSS Academy of Technical Education", 9],
+  ["Nov 2022-Aug 2026 | Noida, India", 8],
 ];
 
 const escapePdf = (value) =>
   value.replaceAll("\\", "\\\\").replaceAll("(", "\\(").replaceAll(")", "\\)");
 
-let y = 760;
-const commands = ["BT", "/F1 10 Tf", "50 760 Td"];
+const yStart = 748;
+let y = yStart;
+const commands = ["BT", "/F1 9 Tf", "54 748 Td"];
 for (const [line, size] of lines) {
-  commands.push(`/${size >= 11 ? "F2" : "F1"} ${size} Tf`);
-  commands.push(`0 ${y === 760 ? 0 : -18} Td`);
+  commands.push(`/${size >= 10 ? "F2" : "F1"} ${size} Tf`);
+  commands.push(`0 ${y === yStart ? 0 : -14} Td`);
   commands.push(`(${escapePdf(line)}) Tj`);
-  y -= 18;
+  y -= 14;
 }
 commands.push("ET");
 const stream = commands.join("\n");
@@ -71,5 +81,6 @@ for (const offset of offsets.slice(1)) {
 pdf += `trailer\n<< /Size ${objects.length + 1} /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF\n`;
 
 await mkdir("public", { recursive: true });
+await writeFile("public/resume.pdf", pdf, "binary");
 await writeFile("public/aviral-shukla-resume.pdf", pdf, "binary");
-console.log("Generated public/aviral-shukla-resume.pdf");
+console.log("Generated concise resume PDFs");

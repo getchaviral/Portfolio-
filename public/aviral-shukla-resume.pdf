@@ -9,104 +9,131 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>
 endobj
 4 0 obj
-<< /Length 1745 >>
+<< /Length 2786 >>
 stream
 BT
-/F1 10 Tf
-50 760 Td
-/F2 22 Tf
+/F1 9 Tf
+54 748 Td
+/F2 20 Tf
 0 0 Td
-(Aviral Shukla) Tj
-/F1 10 Tf
-0 -18 Td
-(FULL STACK DEVELOPER) Tj
+(AVIRAL SHUKLA) Tj
+/F2 10 Tf
+0 -14 Td
+(Full Stack Developer) Tj
 /F1 9 Tf
-0 -18 Td
-(Noida, India  |  shuklaaviral403@gmail.com  |  github.com/getchaviral) Tj
+0 -14 Td
+(Noida, India | shuklaaviral403@gmail.com | +91-9555780318) Tj
 /F1 9 Tf
-0 -18 Td
+0 -14 Td
+(github.com/getchaviral | linkedin.com/in/aviral-shukla-736a7622b) Tj
+/F1 9 Tf
+0 -14 Td
 () Tj
-/F2 11 Tf
-0 -18 Td
-(PROFILE) Tj
+/F2 10 Tf
+0 -14 Td
+(SUMMARY) Tj
 /F1 9 Tf
-0 -18 Td
-(Full Stack Developer experienced in React.js, Node.js, Express.js, MongoDB,) Tj
+0 -14 Td
+(Full-stack developer with experience across React, TypeScript, Node.js, SQL and NoSQL databases,) Tj
 /F1 9 Tf
-0 -18 Td
-(Redis, OAuth 2.0, JWT authentication, Razorpay, and scalable backend systems.) Tj
+0 -14 Td
+(authentication, file management, REST APIs and AI-powered web workflows.) Tj
 /F1 9 Tf
-0 -18 Td
+0 -14 Td
 () Tj
-/F2 11 Tf
-0 -18 Td
+/F2 10 Tf
+0 -14 Td
+(EXPERIENCE) Tj
+/F1 9 Tf
+0 -14 Td
+(Full Stack Developer | Inkhub Tattoos India | Sep 2026-Dec 2026) Tj
+/F1 8 Tf
+0 -14 Td
+(Built an internal business dashboard for onboarding, connected accounts, Google Drive and Shopify orders.) Tj
+/F1 8 Tf
+0 -14 Td
+(Developed team chat, discussion threads, task management and Shopify/WhatsApp workflows.) Tj
+/F1 9 Tf
+0 -14 Td
+() Tj
+/F1 9 Tf
+0 -14 Td
+(Full Stack Developer Intern | Totely India | Jul 2026-Aug 2026) Tj
+/F1 8 Tf
+0 -14 Td
+(Built an AI-powered exhibition platform with React, TypeScript, Node.js, Express and MySQL.) Tj
+/F1 8 Tf
+0 -14 Td
+(Implemented JWT, REST APIs, GCS uploads and hardened validation, SQL parameterization and rate limiting.) Tj
+/F1 9 Tf
+0 -14 Td
+() Tj
+/F1 9 Tf
+0 -14 Td
+(Frontend Developer Intern | Vaishnav Technologies | Jul 2025-Aug 2025) Tj
+/F1 8 Tf
+0 -14 Td
+(Built responsive React and Tailwind interfaces and integrated REST APIs; resolved UI defects.) Tj
+/F1 9 Tf
+0 -14 Td
+() Tj
+/F2 10 Tf
+0 -14 Td
 (PROJECTS) Tj
-/F1 10 Tf
-0 -18 Td
-(BloodBond Platform) Tj
 /F1 9 Tf
-0 -18 Td
-(Donor matching, Google OAuth, Redis caching, RBAC, and REST APIs.) Tj
+0 -14 Td
+(Media Automation Platform | React, Node.js, PostgreSQL, FFmpeg, YouTube API) Tj
+/F1 8 Tf
+0 -14 Td
+(Co-developed reusable frontend components and YouTube OAuth/publishing integrations.) Tj
 /F1 9 Tf
-0 -18 Td
-(Stack: React.js, Node.js, Express.js, MongoDB, Redis) Tj
-/F1 9 Tf
-0 -18 Td
+0 -14 Td
 () Tj
-/F1 10 Tf
-0 -18 Td
-(Reservify) Tj
 /F1 9 Tf
-0 -18 Td
-(Booking system, Razorpay payments, admin dashboard, RBAC, and JWT auth.) Tj
+0 -14 Td
+(BloodBond Platform | React, Node.js, Express, MongoDB, Redis) Tj
+/F1 8 Tf
+0 -14 Td
+(Built blood search with Redis caching, Google OAuth, JWT and role-based access.) Tj
 /F1 9 Tf
-0 -18 Td
-(Stack: React.js, Node.js, Express.js, MongoDB) Tj
-/F1 9 Tf
-0 -18 Td
+0 -14 Td
 () Tj
-/F1 10 Tf
-0 -18 Td
-(MUGGAM) Tj
 /F1 9 Tf
-0 -18 Td
-(Text-to-video workflow, responsive UI, FFmpeg processing, and Google OAuth.) Tj
+0 -14 Td
+(Reservify | React, Node.js, Express, MongoDB, JWT, Razorpay) Tj
+/F1 8 Tf
+0 -14 Td
+(Built reservations, payments and an admin dashboard with CRUD operations.) Tj
 /F1 9 Tf
-0 -18 Td
+0 -14 Td
 () Tj
-/F2 11 Tf
-0 -18 Td
+/F2 10 Tf
+0 -14 Td
 (SKILLS) Tj
+/F1 8 Tf
+0 -14 Td
+(Languages: JavaScript, TypeScript, Python, HTML, CSS) Tj
+/F1 8 Tf
+0 -14 Td
+(Frontend: React.js, Next.js, Tailwind CSS) Tj
+/F1 8 Tf
+0 -14 Td
+(Backend: Node.js, Express.js, REST APIs, JWT) Tj
+/F1 8 Tf
+0 -14 Td
+(Data & Tools: PostgreSQL, MySQL, MongoDB, Redis, Git, GitHub, Docker, Vercel, FFmpeg) Tj
 /F1 9 Tf
-0 -18 Td
-(Frontend: React, Next.js, JavaScript, TypeScript, Tailwind CSS) Tj
-/F1 9 Tf
-0 -18 Td
-(Backend: Node.js, Express.js, REST APIs, OAuth 2.0, JWT) Tj
-/F1 9 Tf
-0 -18 Td
-(Data: MongoDB, MySQL, Redis) Tj
-/F1 9 Tf
-0 -18 Td
-(Core: DSA, OOP, DBMS, Operating Systems, Computer Networks) Tj
-/F1 9 Tf
-0 -18 Td
+0 -14 Td
 () Tj
-/F2 11 Tf
-0 -18 Td
-(ACHIEVEMENTS) Tj
+/F2 10 Tf
+0 -14 Td
+(EDUCATION) Tj
 /F1 9 Tf
-0 -18 Td
-(300+ DSA problems solved) Tj
-/F1 9 Tf
-0 -18 Td
-(Frontend Developer Internship) Tj
-/F1 9 Tf
-0 -18 Td
-(Top 30 among 200+ teams at Build With Delhi Hackathon) Tj
-/F1 9 Tf
-0 -18 Td
-(Smart India Hackathon Participant) Tj
+0 -14 Td
+(B.Tech, Computer Science and Engineering | JSS Academy of Technical Education) Tj
+/F1 8 Tf
+0 -14 Td
+(Nov 2022-Aug 2026 | Noida, India) Tj
 ET
 endstream
 endobj
@@ -123,10 +150,10 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000251 00000 n 
-0000002048 00000 n 
-0000002118 00000 n 
+0000003089 00000 n 
+0000003159 00000 n 
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-2193
+3234
 %%EOF

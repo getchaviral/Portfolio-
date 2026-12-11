@@ -1,7 +1,11 @@
-"use client";
+import { cn } from "@/lib/utils";
 
-import { motion, useReducedMotion } from "framer-motion";
-
+/**
+ * Entrance animation that is safe by default:
+ * the element is revealed by a plain CSS animation, so the content is
+ * visible even if JavaScript never runs (unlike an IntersectionObserver /
+ * framer-motion fade that leaves `opacity: 0` in the server HTML).
+ */
 export function Reveal({
   children,
   className,
@@ -11,17 +15,12 @@ export function Reveal({
   className?: string;
   delay?: number;
 }) {
-  const reduceMotion = useReducedMotion();
-
   return (
-    <motion.div
-      className={className}
-      initial={reduceMotion ? false : { opacity: 0, y: 16 }}
-      whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-80px" }}
-      transition={{ duration: 0.5, delay, ease: [0.22, 1, 0.36, 1] }}
+    <div
+      className={cn("reveal", className)}
+      style={delay ? { animationDelay: `${delay}s` } : undefined}
     >
       {children}
-    </motion.div>
+    </div>
   );
 }

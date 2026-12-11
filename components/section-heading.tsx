@@ -10,7 +10,7 @@ export function SectionHeading({
   id?: string;
 }) {
   return (
-    <div className="mb-10 grid gap-4 md:grid-cols-12 md:items-end">
+    <div className="mb-5 grid gap-2 md:grid-cols-12 md:items-end">
       <div className="md:col-span-7">
         <span className="label block">{eyebrow}</span>
         <h2

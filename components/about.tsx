@@ -12,28 +12,19 @@ export function About() {
               <p className="mt-4 font-mono text-[11px] leading-5 text-faint">
                 {profile.location}
                 <br />
-                B.Tech CSE, class of 2026
+                B.Tech CSE, 2026
               </p>
             </div>
 
             <div className="md:col-span-8">
               <p className="font-display text-2xl leading-[1.35] tracking-tight text-ink sm:text-[1.75rem]">
-                I started on the frontend because I liked seeing things work, and
-                stayed for the backend because that&apos;s where the real
-                constraints live.
+                I build across the interface and the system behind it.
               </p>
               <p className="mt-5 max-w-2xl text-[15px] leading-7 text-muted">
-                Since 2025 I&apos;ve been shipping as an intern — first at
-                Vaishnav Technologies on responsive UI, now at Totely India on a
-                full-stack platform with auth, file storage and an API that has
-                to hold up under abuse. Outside work you&apos;ll find me
-                grinding DSA (300+ problems and counting) or building yet
-                another side project because a weekend without shipping feels
-                wasted.
-              </p>
-              <p className="mt-5 max-w-2xl text-[15px] leading-7 text-muted">
-                I&apos;m looking for a team that will let me own features end to
-                end and review my code honestly. I&apos;ll return the favour.
+                My recent work includes internal business dashboards, AI-powered
+                exhibitions, social publishing, reservations and secure blood
+                availability search. I focus on complete features, clear
+                interfaces and dependable backend behavior.
               </p>
             </div>
           </div>

@@ -37,9 +37,11 @@ export function SiteHeader() {
         </div>
 
         <div className="flex items-center gap-2">
-          <Button asChild size="sm" className="hidden sm:inline-flex">
+          <Button asChild size="sm" className="inline-flex">
             <a href={profile.resumePdf} download>
-              <Download className="size-3.5" /> Résumé
+              <Download className="size-3.5" />
+              <span className="hidden sm:inline">Résumé</span>
+              <span className="sr-only sm:hidden">Download résumé</span>
             </a>
           </Button>
           <button
